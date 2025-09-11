@@ -59,11 +59,16 @@ step 1: look at the LOINC.csv dataset to see the column names choose what column
 step 2: Once Columns are chosen, rename given column names into code, description and last_updated
 
 step 3: save to csv file using
+
 `file_output_path = 'HHA-507-2025/Module1_MedicalCodexes/loinc/output/loinc_small.csv'`
+
 `loinc_small.to_csv('HHA-507-2025/Module1_MedicalCodexes/loinc/output/loinc_small.csv')`
 
 step 4: use 
-`loinc_small.to_csv('HHA-507-2025/Module1_MedicalCodexes/loinc/output/loinc_small_noindex.csv', index=False` to remove the index
+
+`loinc_small.to_csv('HHA-507-2025/Module1_MedicalCodexes/loinc/output/loinc_small_noindex.csv', index=False` 
+
+to remove the index
 
 step 5: commit to githib using
     git add .
@@ -72,17 +77,23 @@ step 5: commit to githib using
 
 ### NPI
 step 1: Import the file 
+
 `HHA-507-2025/Module1_MedicalCodexes/npi/npidata_pfile_20050523-20250810.csv` 
+
 as a file path
 
 step 2: Using that file path, view the dataset using polars. its faster to use polars than pandas becauce of how massive the dataset is 
 
 step 3: Choose the columns to keep in the data set. In this case, we chose NPI, Provider Last Name (Legal Name). We added the last_updated column after using a seperate function. 
 
-step 4: save the dataset as a parquet file by using `df_polars_small.write_parquet('HHA-507-2025/Module1_MedicalCodexes/npi/output/npi_small.parquet)`
+step 4: save the dataset as a parquet file by using 
+
+`df_polars_small.write_parquet('HHA-507-2025/Module1_MedicalCodexes/npi/output/npi_small.parquet)`
 
 step 5: turn the parquet back into a csv file using 
+
 `df_from_parquet = pl.read_parquet('HHA-507-2025/Module1_MedicalCodexes/npi/output/npi_small.parquet'`
+
 `df_from_parquet.write_csv('HHA-507-2025/Module1_MedicalCodexes/npi/output/npi_small_from_parquet.csv')`
 
 step 6: commit to githib using
