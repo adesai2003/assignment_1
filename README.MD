@@ -18,8 +18,11 @@ step 4: Clean the dataset and look at column headers to decide what to use for c
 step 5: save the cleaned dataset as a csv file under output
 
 step 6: commit to githib using
+    
     git add .
+    
     git commit -m 'message'
+    
     git push
 
 ### ICD
@@ -34,8 +37,11 @@ step 3: Clean the dataset and look at column headers to decide what to use for c
 step 4: save the cleaned dataset as a csv file under output
 
 step 5: commit to githib using
+
     git add .
+    
     git commit -m 'message'
+    
     git push
 
 **WHO**
@@ -49,8 +55,11 @@ step 3: Clean the dataset and look at column headers to decide what to use for c
 step 4: save the cleaned dataset as a csv file under output
 
 step 5: commit to githib using
+    
     git add .
+    
     git commit -m 'message'
+    
     git push
 
 ### LOINC
@@ -71,8 +80,11 @@ step 4: use
 to remove the index
 
 step 5: commit to githib using
+    
     git add .
+    
     git commit -m 'message'
+    
     git push
 
 ### NPI
@@ -97,8 +109,11 @@ step 5: turn the parquet back into a csv file using
 `df_from_parquet.write_csv('HHA-507-2025/Module1_MedicalCodexes/npi/output/npi_small_from_parquet.csv')`
 
 step 6: commit to githib using
+    
     git add .
+    
     git commit -m 'message'
+    
     git push
 
 ### RXNORM
