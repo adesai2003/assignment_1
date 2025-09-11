@@ -9,8 +9,11 @@ step 1: Take your input dataset `HHA-507-2025/Module1_MedicalCodexes/hcpcs/HCPC2
 step 2: adjust the columns using the script provided
 
 step 3: use the script 
+
 `output_path = "Module1_MedicalCodexes/hcpcs/output/HCPC2025_OCT_ANWEB.csv"`
+
 `df.to_csv(output_path, index=False)`
+
 in order to covert the txt file into a csv file
 
 step 4: Clean the dataset and look at column headers to decide what to use for code, description and last updated
